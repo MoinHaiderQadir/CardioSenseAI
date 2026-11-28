@@ -1,0 +1,103 @@
+{
+  "evaluated": true,
+  "test_source": "mitbih_test.csv",
+  "is_true_holdout": true,
+  "n_samples": 21892,
+  "accuracy": 0.9808,
+  "macro_precision": 0.8792,
+  "macro_recall": 0.9265,
+  "macro_f1": 0.8987,
+  "confusion_matrix": [
+    [
+      17944,
+      119,
+      16,
+      32,
+      7
+    ],
+    [
+      84,
+      459,
+      8,
+      4,
+      1
+    ],
+    [
+      49,
+      8,
+      1348,
+      40,
+      3
+    ],
+    [
+      9,
+      0,
+      6,
+      147,
+      0
+    ],
+    [
+      26,
+      3,
+      6,
+      0,
+      1573
+    ]
+  ],
+  "class_names": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "class_full_names": [
+    "Normal",
+    "Supraventricular ectopic",
+    "Ventricular ectopic",
+    "Fusion",
+    "Unknown / unclassifiable"
+  ],
+  "per_class": [
+    {
+      "class": "N",
+      "full_name": "Normal",
+      "precision": 0.9907,
+      "recall": 0.9904,
+      "f1": 0.9906,
+      "support": 18118
+    },
+    {
+      "class": "S",
+      "full_name": "Supraventricular ectopic",
+      "precision": 0.7793,
+      "recall": 0.8255,
+      "f1": 0.8017,
+      "support": 556
+    },
+    {
+      "class": "V",
+      "full_name": "Ventricular ectopic",
+      "precision": 0.974,
+      "recall": 0.9309,
+      "f1": 0.952,
+      "support": 1448
+    },
+    {
+      "class": "F",
+      "full_name": "Fusion",
+      "precision": 0.6592,
+      "recall": 0.9074,
+      "f1": 0.7636,
+      "support": 162
+    },
+    {
+      "class": "Q",
+      "full_name": "Unknown / unclassifiable",
+      "precision": 0.9931,
+      "recall": 0.9782,
+      "f1": 0.9856,
+      "support": 1608
+    }
+  ]
+}

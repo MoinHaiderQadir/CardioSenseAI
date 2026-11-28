@@ -1,0 +1,16 @@
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+node_modules/
+/frontend/cardiosense/build/
+
+dataset/*.csv
+*.csv
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
