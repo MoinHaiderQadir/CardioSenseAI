@@ -19,7 +19,7 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
     }
     setLoading(true);
     try {
-      const response = await axios.post('http://127.0.0.1:5000/predict', { signal: values });
+      const response = await axios.post('/predict', { signal: values });
       setPredictionResult({ ...response.data, signal: values, signal_source: 'manual' });
       setActiveTab('Analysis');
     } catch (err) {
@@ -48,7 +48,7 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
     try {
       const formData = new FormData();
       formData.append('image', selectedImage);
-      const response = await axios.post('http://127.0.0.1:5000/process-image', formData, {
+      const response = await axios.post('/process-image', formData, {
         headers: { 'Content-Type': 'multipart/form-data' }
       });
 

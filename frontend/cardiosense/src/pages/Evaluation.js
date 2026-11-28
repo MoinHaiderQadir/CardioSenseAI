@@ -23,7 +23,7 @@ function Evaluation() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    axios.get('http://127.0.0.1:5000/metrics')
+  axios.get('/metrics')
       .then(res => { setData(res.data); setLoading(false); })
       .catch(() => {
         setError('Cannot connect to backend. Make sure Flask is running on port 5000.');
