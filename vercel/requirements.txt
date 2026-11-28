@@ -1,0 +1,5 @@
+flask==3.0.3
+numpy==1.26.4
+scipy==1.13.1
+opencv-python-headless==4.10.0.84
+onnxruntime==1.19.2
