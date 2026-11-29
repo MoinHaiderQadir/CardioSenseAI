@@ -42,15 +42,15 @@ function SignalChart({ signal, height = 240, title = 'ECG signal', caption }) {
 
   return (
     <div style={{
-      background: 'rgba(255,255,255,0.05)',
+      background: '#ffffff',
       borderRadius: '12px',
       padding: '1.25rem',
-      border: '1px solid rgba(255,255,255,0.1)'
+      border: '1px solid #d7dee3'
     }}>
-      <h3 style={{ color: 'white', fontSize: '16px', marginTop: 0, marginBottom: '0.25rem' }}>
+      <h3 style={{ color: '#16222f', fontSize: '16px', marginTop: 0, marginBottom: '0.25rem' }}>
         {title}
       </h3>
-      <div style={{ color: '#94a3b8', fontSize: '12px', marginBottom: '0.75rem' }}>
+      <div style={{ color: '#5a6872', fontSize: '12px', marginBottom: '0.75rem' }}>
         {caption || `${values.length} samples analysed by the model`}
       </div>
 
@@ -60,11 +60,11 @@ function SignalChart({ signal, height = 240, title = 'ECG signal', caption }) {
             <line
               x1={padL} x2={W - padR}
               y1={y(t.v)} y2={y(t.v)}
-              stroke="rgba(255,255,255,0.08)" strokeWidth="1"
+              stroke="#e2e7eb" strokeWidth="1"
             />
             <text
               x={padL - 8} y={y(t.v) + 4}
-              fill="#64748b" fontSize="11" textAnchor="end"
+              fill="#6e7d87" fontSize="11" textAnchor="end"
               fontFamily="system-ui, sans-serif"
             >
               {t.label}
@@ -77,11 +77,11 @@ function SignalChart({ signal, height = 240, title = 'ECG signal', caption }) {
             <line
               x1={x(t)} x2={x(t)}
               y1={padT} y2={padT + plotH}
-              stroke="rgba(255,255,255,0.05)" strokeWidth="1"
+              stroke="#ffffff" strokeWidth="1"
             />
             <text
               x={x(t)} y={H - 12}
-              fill="#64748b" fontSize="11" textAnchor="middle"
+              fill="#6e7d87" fontSize="11" textAnchor="middle"
               fontFamily="system-ui, sans-serif"
             >
               {t}
@@ -91,29 +91,29 @@ function SignalChart({ signal, height = 240, title = 'ECG signal', caption }) {
 
         <line
           x1={padL} x2={W - padR} y1={padT + plotH} y2={padT + plotH}
-          stroke="rgba(255,255,255,0.2)" strokeWidth="1"
+          stroke="#c7d0d7" strokeWidth="1"
         />
         <line
           x1={padL} x2={padL} y1={padT} y2={padT + plotH}
-          stroke="rgba(255,255,255,0.2)" strokeWidth="1"
+          stroke="#c7d0d7" strokeWidth="1"
         />
 
         <polyline
           points={points}
           fill="none"
-          stroke="#38bdf8"
+          stroke="#0a549c"
           strokeWidth="1.8"
           strokeLinejoin="round"
           strokeLinecap="round"
         />
 
-        <circle cx={x(peakIdx)} cy={y(values[peakIdx])} r="4" fill="#f472b6" />
+        <circle cx={x(peakIdx)} cy={y(values[peakIdx])} r="4" fill="#9b1c1c" />
         <text
           x={x(peakIdx)}
           y={y(values[peakIdx]) - 10 < padT + 12
               ? y(values[peakIdx]) + 18
               : y(values[peakIdx]) - 10}
-          fill="#f472b6" fontSize="11" textAnchor="middle"
+          fill="#9b1c1c" fontSize="11" textAnchor="middle"
           fontFamily="system-ui, sans-serif"
         >
           Peak amplitude
@@ -121,7 +121,7 @@ function SignalChart({ signal, height = 240, title = 'ECG signal', caption }) {
 
         <text
           x={padL + plotW / 2} y={H - 1}
-          fill="#64748b" fontSize="11" textAnchor="middle"
+          fill="#6e7d87" fontSize="11" textAnchor="middle"
           fontFamily="system-ui, sans-serif"
         >
           Sample index

@@ -18,7 +18,7 @@ function App() {
         <div className="header-left">
           <span className="logo">❤️</span>
           <div>
-            <h1>CardioSense AI</h1>
+            <h1>Cardio<span style={{ color: '#b1253a' }}>Sense AI</span></h1>
             <p>AI-Based ECG Heart Attack Risk Detection System</p>
           </div>
         </div>

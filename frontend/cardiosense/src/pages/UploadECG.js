@@ -77,8 +77,8 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
 
   return (
     <div style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem' }}>
-      <h2 style={{ color: 'white', marginBottom: '0.5rem' }}>Upload ECG Signal</h2>
-      <p style={{ color: '#94a3b8', marginBottom: '1.5rem' }}>
+      <h2 style={{ color: '#16222f', marginBottom: '0.5rem' }}>Upload ECG Signal</h2>
+      <p style={{ color: '#5a6872', marginBottom: '1.5rem' }}>
         Analyze ECG by entering signal values or uploading an ECG image
       </p>
 
@@ -91,8 +91,8 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
             borderRadius: '8px',
             border: 'none',
             cursor: 'pointer',
-            background: activeMode === 'manual' ? '#3b82f6' : 'rgba(255,255,255,0.1)',
-            color: 'white',
+            background: activeMode === 'manual' ? '#0a549c' : '#e7ecef',
+            color: activeMode === 'manual' ? '#ffffff' : '#1b2227',
             fontWeight: activeMode === 'manual' ? '600' : '400'
           }}
         >
@@ -105,8 +105,8 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
             borderRadius: '8px',
             border: 'none',
             cursor: 'pointer',
-            background: activeMode === 'image' ? '#3b82f6' : 'rgba(255,255,255,0.1)',
-            color: 'white',
+            background: activeMode === 'image' ? '#0a549c' : '#e7ecef',
+            color: activeMode === 'image' ? '#ffffff' : '#1b2227',
             fontWeight: activeMode === 'image' ? '600' : '400'
           }}
         >
@@ -117,10 +117,10 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
       {/* Manual Input Mode */}
       {activeMode === 'manual' && (
         <div style={{
-          background: 'rgba(255,255,255,0.05)',
+          background: '#ffffff',
           borderRadius: '12px',
           padding: '1.5rem',
-          border: '1px solid rgba(255,255,255,0.1)'
+          border: '1px solid #d7dee3'
         }}>
           <textarea
             value={signalInput}
@@ -129,10 +129,10 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
             style={{
               width: '100%',
               height: '180px',
-              background: 'rgba(0,0,0,0.3)',
-              border: '1px solid rgba(255,255,255,0.1)',
+              background: '#ffffff',
+              border: '1px solid #d7dee3',
               borderRadius: '8px',
-              color: 'white',
+              color: '#16222f',
               padding: '1rem',
               fontFamily: 'monospace',
               fontSize: '12px',
@@ -141,7 +141,7 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
             }}
           />
           {error && (
-            <div style={{ color: '#f87171', marginTop: '0.75rem', fontSize: '14px' }}>
+            <div style={{ color: '#9b1c1c', marginTop: '0.75rem', fontSize: '14px' }}>
               ⚠️ {error}
             </div>
           )}
@@ -151,8 +151,8 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
               disabled={loading}
               style={{
                 padding: '0.6rem 1.5rem',
-                background: '#3b82f6',
-                color: 'white',
+                background: '#0a549c',
+                color: '#ffffff',
                 border: 'none',
                 borderRadius: '8px',
                 cursor: loading ? 'not-allowed' : 'pointer',
@@ -169,13 +169,13 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
       {/* Image Mode */}
       {activeMode === 'image' && (
         <div style={{
-          background: 'rgba(255,255,255,0.05)',
+          background: '#ffffff',
           borderRadius: '12px',
           padding: '1.5rem',
-          border: '1px solid rgba(255,255,255,0.1)'
+          border: '1px solid #d7dee3'
         }}>
           <div style={{
-            border: '2px dashed rgba(255,255,255,0.2)',
+            border: '2px dashed #c7d0d7',
             borderRadius: '8px',
             padding: '2rem',
             textAlign: 'center',
@@ -190,11 +190,11 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
             />
             <label htmlFor="ecg-image-input" style={{ cursor: 'pointer' }}>
               <div style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>📁</div>
-              <div style={{ color: '#94a3b8', fontSize: '14px' }}>
+              <div style={{ color: '#5a6872', fontSize: '14px' }}>
                 Click to select ECG image
               </div>
               {selectedImage && (
-                <div style={{ color: '#34d399', marginTop: '0.5rem', fontSize: '13px' }}>
+                <div style={{ color: '#11684f', marginTop: '0.5rem', fontSize: '13px' }}>
                   ✅ {selectedImage.name}
                 </div>
               )}
@@ -210,14 +210,14 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
                   maxWidth: '100%',
                   maxHeight: '200px',
                   borderRadius: '8px',
-                  border: '1px solid rgba(255,255,255,0.1)'
+                  border: '1px solid #d7dee3'
                 }}
               />
             </div>
           )}
 
           {error && (
-            <div style={{ color: '#f87171', marginBottom: '0.75rem', fontSize: '14px' }}>
+            <div style={{ color: '#9b1c1c', marginBottom: '0.75rem', fontSize: '14px' }}>
               ⚠️ {error}
             </div>
           )}
@@ -228,8 +228,8 @@ function UploadECG({ setPredictionResult, setActiveTab }) {
               disabled={extracting || !selectedImage}
               style={{
                 padding: '0.6rem 1.5rem',
-                background: selectedImage ? '#3b82f6' : 'rgba(255,255,255,0.1)',
-                color: 'white',
+                background: selectedImage ? '#0a549c' : '#e2e7eb',
+                color: selectedImage ? '#ffffff' : '#6e7d87',
                 border: 'none',
                 borderRadius: '8px',
                 cursor: (extracting || !selectedImage) ? 'not-allowed' : 'pointer',

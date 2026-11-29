@@ -2,8 +2,8 @@ import React from 'react';
 import { RadialBarChart, RadialBar, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Cell } from 'recharts';
 import SignalChart from './SignalChart';
 
-const CLASS_COLORS = { 0: '#22c55e', 1: '#f59e0b', 2: '#ef4444', 3: '#f97316', 4: '#6b7280' };
-const RISK_COLORS = { 'Low Risk': '#22c55e', 'Moderate Risk': '#f59e0b', 'High Risk': '#ef4444', 'Unknown': '#6b7280' };
+const CLASS_COLORS = { 0: '#11684f', 1: '#96570a', 2: '#9b1c1c', 3: '#8a5212', 4: '#5a6872' };
+const RISK_COLORS = { 'Low Risk': '#11684f', 'Moderate Risk': '#96570a', 'High Risk': '#9b1c1c', 'Unknown': '#5a6872' };
 
 function Analysis({ result }) {
   if (!result) {

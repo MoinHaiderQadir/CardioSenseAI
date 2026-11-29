@@ -2,15 +2,15 @@ import React from 'react';
 
 function ModelInfo() {
   const layers = [
-    { name: 'Input Layer', detail: 'Shape: (187, 1) — ECG signal', color: '#3b82f6' },
-    { name: 'Conv1D (64 filters)', detail: 'Kernel size 5, ReLU activation', color: '#8b5cf6' },
-    { name: 'BatchNorm + MaxPool + Dropout', detail: 'Normalization & 20% dropout', color: '#8b5cf6' },
-    { name: 'Conv1D (128 filters)', detail: 'Kernel size 3, ReLU activation', color: '#8b5cf6' },
-    { name: 'BatchNorm + MaxPool + Dropout', detail: 'Normalization & 20% dropout', color: '#8b5cf6' },
-    { name: 'LSTM (64 units)', detail: 'Temporal sequence learning', color: '#06b6d4' },
-    { name: 'Dropout (30%)', detail: 'Regularization', color: '#06b6d4' },
-    { name: 'Dense (64)', detail: 'ReLU activation', color: '#10b981' },
-    { name: 'Output Dense (5)', detail: 'Softmax — 5 cardiac classes', color: '#f59e0b' },
+    { name: 'Input Layer', detail: 'Shape: (187, 1) — ECG signal', color: '#0a549c' },
+    { name: 'Conv1D (64 filters)', detail: 'Kernel size 5, ReLU activation', color: '#2a6c96' },
+    { name: 'BatchNorm + MaxPool + Dropout', detail: 'Normalization & 20% dropout', color: '#2a6c96' },
+    { name: 'Conv1D (128 filters)', detail: 'Kernel size 3, ReLU activation', color: '#2a6c96' },
+    { name: 'BatchNorm + MaxPool + Dropout', detail: 'Normalization & 20% dropout', color: '#2a6c96' },
+    { name: 'LSTM (64 units)', detail: 'Temporal sequence learning', color: '#0a7a8c' },
+    { name: 'Dropout (30%)', detail: 'Regularization', color: '#0a7a8c' },
+    { name: 'Dense (64)', detail: 'ReLU activation', color: '#11684f' },
+    { name: 'Output Dense (5)', detail: 'Softmax — 5 cardiac classes', color: '#96570a' },
   ];
 
   return (
@@ -56,11 +56,11 @@ function ModelInfo() {
           <h3 style={{marginTop:'2rem'}}>🎯 Per-Class Performance</h3>
           <div className="specs-table">
             {[
-              ['N — Normal', '99%', '#22c55e'],
-              ['S — Supraventricular', '80%', '#f59e0b'],
-              ['V — Ventricular', '95%', '#ef4444'],
-              ['F — Fusion', '76%', '#f97316'],
-              ['Q — Unknown', '99%', '#6b7280'],
+              ['N — Normal', '99%', '#11684f'],
+              ['S — Supraventricular', '80%', '#96570a'],
+              ['V — Ventricular', '95%', '#9b1c1c'],
+              ['F — Fusion', '76%', '#8a5212'],
+              ['Q — Unknown', '99%', '#5a6872'],
             ].map(([cls, acc, color]) => (
               <div key={cls} className="spec-row">
                 <span className="spec-key">{cls}</span>
